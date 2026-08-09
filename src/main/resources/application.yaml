@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: stock-trading-unary-client
+  grpc:
+    client:
+      channel:
+        stock-trader-server:
+          target: "static://localhost:9090"

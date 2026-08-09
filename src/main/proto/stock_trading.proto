@@ -1,0 +1,23 @@
+syntax = "proto3";
+option java_multiple_files=true;
+option java_package="com.rishabhtech.grpc.stock_trading";
+option java_outer_classname="StockTradingProto";
+package stock_trading;
+
+service StockTradingService {
+  //UNARY - RPS -> get current stock price
+  rpc getStockPrice(StockRequest) returns (StockResponse);
+
+  //SERVER STREAMING - SRS -> subscribe to stock price
+  rpc subscribeStockPrice(StockRequest) returns (stream StockResponse);
+}
+
+message StockRequest{
+  string stock_symbol=1;
+}
+
+message StockResponse{
+  string stock_symbol=1;
+  double price=2;
+  string timestamp=3;
+}
