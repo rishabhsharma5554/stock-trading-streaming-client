@@ -66,7 +66,7 @@ The gRPC client configuration is defined in `src/main/resources/application.yaml
 ```yaml
 spring:
   application:
-    name: stock-trading-unary-client
+    name: stock-trading-streaming-client
   grpc:
     client:
       channel:
