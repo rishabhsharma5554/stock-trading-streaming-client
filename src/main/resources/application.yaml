@@ -1,6 +1,6 @@
 spring:
   application:
-    name: stock-trading-unary-client
+    name: stock-trading-streamming-client
   grpc:
     client:
       channel:
